@@ -1,0 +1,171 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+}
+nav{
+  justify-content: space-between;
+  display:flex;
+  background-color: rgb(241, 239, 239);
+
+  border-bottom: solid white;
+}
+.edit0{
+  background-color: blue;
+  height:20px;
+  width:20px;
+}
+.edit01{
+  display:flex;
+  padding:20px;
+}
+.div1{
+  
+  display:flex;
+ margin: 20px;
+
+}
+.div1 a{
+  text-decoration: none;
+  width:150px;
+
+}
+.don{
+  background-color: blue;
+  color:white;
+  height:50px;
+  width:150px;
+  border:none;
+  margin-top: 5px;
+  margin-right: 70px;
+  padding:10px;
+  
+}
+.edit3{
+  background-color: white;
+  height:180px;
+  padding-top: 20px;
+ 
+}
+.edit4{
+  width:20%;
+  padding-left: 50px;
+ 
+}
+.edit2{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 36px;
+  margin-bottom: 5px;
+  
+}
+.edit5{
+  display:flex;
+  padding:0 40px;
+  background-color: rgb(229, 222, 222);
+  align-items: center;
+  height:65px;
+  margin-top: 30px;
+
+}
+.edit5 a{
+  text-decoration: none;
+  color:black;
+  font-weight: bold;
+  font-size: 18px;
+}
+.edit6{
+  display:flex;
+  background-color: blue;
+  height:22px;
+  width:22px;
+  border-radius: 350px;
+  
+}
+.edit7{
+  display:flex;
+  padding:20px;
+}
+.edit8{
+  display:flex;
+  padding-left: 200px;
+}
+.edit9{
+  margin: 35px;
+  padding-left:0px;
+  padding-bottom:20px;
+  width: 33%;
+}
+.edit10{
+  background-color: blue;
+  height:200px;
+  width:100%;
+  
+}
+.edit11{
+  display:flex;
+  padding-left:90px;
+  padding-bottom:20px;
+  line-height: 1.6;
+  
+}
+
+
+.edit12{
+  background-color: rgb(192, 188, 188);
+}
+
+.edit13{
+  display: flex;
+ justify-content: center;
+
+ padding-left:80px;
+ gap:40px;
+ padding-bottom: 50px;
+
+ 
+}
+.edit13 a{
+  text-decoration: none;
+  color:black;
+  
+}
+.edit13 li{
+  list-style: none;
+}
+.edit14{
+  padding: 0px;;
+}
+.edit14 a{
+  margin-bottom: 8px;
+}
+.edit15{
+  font-size: 16px;
+  font-weight: bold;
+}
+.edit13 ul{
+  line-height: 1.6;
+}
+footer{
+  background-color: blue;
+  color:white;
+  padding: 15px 40px;
+}
+.edit16{
+  display: flex;
+  justify-content: space-between;
+ 
+}
+ .edit17  a{
+  text-decoration: none;
+   color: white;
+  
+   
+    
+}
+.edit17 li{
+  list-style: none;
+   display: inline-block;
+   margin-left: 20px;
+   margin-right: 20px;
+}
+
